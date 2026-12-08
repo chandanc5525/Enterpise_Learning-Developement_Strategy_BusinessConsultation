@@ -1,0 +1,151 @@
+certification_record_id,employee_id,certification_name,issuing_body,issue_date,expiry_date,status
+CRT00001,EMP00170,Microsoft Certified: Azure Developer Associate,Microsoft,2024-04-29,2026-04-29,Expired
+CRT00002,EMP00040,Certified Professional in Learning and Performance,Association for Talent Development,2025-06-11,2027-06-11,Active
+CRT00003,EMP00105,Certified Kubernetes Administrator,The Linux Foundation,2025-09-29,,Active
+CRT00004,EMP00181,HubSpot Sales Software Certification,HubSpot Academy,2025-11-07,2028-11-06,Active
+CRT00005,EMP00251,SHRM Certified Professional,Society for Human Resource Management,2026-09-18,,Active
+CRT00006,EMP00248,Google Professional Data Engineer,Google Cloud,2025-11-03,2028-11-02,Active
+CRT00007,EMP00451,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-10-17,2029-10-16,Active
+CRT00008,EMP00504,Databricks Certified Data Engineer,Databricks,2026-10-27,2028-10-26,Active
+CRT00009,EMP00171,Databricks Certified Data Engineer,Databricks,2025-08-27,2028-08-26,Active
+CRT00010,EMP00017,AWS Certified Machine Learning - Specialty,Amazon Web Services,2023-06-21,2025-06-20,Expired
+CRT00011,EMP00078,SHRM Certified Professional,Society for Human Resource Management,2026-05-20,2028-05-19,Active
+CRT00012,EMP00185,PMI Project Management Professional (PMP),Project Management Institute,2025-08-04,,Active
+CRT00013,EMP00126,Databricks Certified Data Engineer,Databricks,2026-08-28,2029-08-27,Active
+CRT00014,EMP00131,Pragmatic Institute Product Management Certificate,Pragmatic Institute,2026-12-17,2029-12-16,Active
+CRT00015,EMP00388,Certified Professional in Learning and Performance,Association for Talent Development,2026-05-09,2029-05-08,Active
+CRT00016,EMP00355,Prosci Change Management Certification,Prosci,2026-09-10,2029-09-09,Active
+CRT00017,EMP00052,Certified Kubernetes Administrator,The Linux Foundation,2026-12-04,2028-12-03,Active
+CRT00018,EMP00086,AWS Certified Solutions Architect,Amazon Web Services,2026-02-10,2029-02-09,Active
+CRT00019,EMP00459,Databricks Certified Data Engineer,Databricks,2026-07-02,,Active
+CRT00020,EMP00468,Certified Professional in Learning and Performance,Association for Talent Development,2026-12-20,2028-12-19,Active
+CRT00021,EMP00507,Databricks Certified Data Engineer,Databricks,2026-06-18,2029-06-17,Active
+CRT00022,EMP00317,Databricks Certified Data Engineer,Databricks,2026-04-03,2028-04-02,Active
+CRT00023,EMP00480,Google Professional Data Engineer,Google Cloud,2026-09-04,,Active
+CRT00024,EMP00205,AWS Certified Solutions Architect,Amazon Web Services,2026-04-19,2028-04-18,Active
+CRT00025,EMP00153,CFA Institute Investment Foundations,CFA Institute,2026-05-31,2028-05-30,Active
+CRT00026,EMP00474,Databricks Certified Data Engineer,Databricks,2026-07-20,,Active
+CRT00027,EMP00132,PMI Project Management Professional (PMP),Project Management Institute,2026-06-14,2028-06-13,Active
+CRT00028,EMP00515,Databricks Certified Data Engineer,Databricks,2026-10-16,,Active
+CRT00029,EMP00534,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-11-17,,Active
+CRT00030,EMP00154,AWS Certified Machine Learning - Specialty,Amazon Web Services,2024-04-26,,Active
+CRT00031,EMP00332,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-06-23,,Active
+CRT00032,EMP00324,Google Professional Data Engineer,Google Cloud,2026-02-08,2029-02-07,Active
+CRT00033,EMP00379,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-12-30,,Active
+CRT00034,EMP00372,Microsoft Certified: Azure Developer Associate,Microsoft,2026-07-03,2028-07-02,Active
+CRT00035,EMP00481,CFA Institute Investment Foundations,CFA Institute,2026-12-31,2028-12-30,Active
+CRT00036,EMP00282,HubSpot Sales Software Certification,HubSpot Academy,2026-09-11,,Active
+CRT00037,EMP00489,Google Professional Data Engineer,Google Cloud,2026-12-13,2028-12-12,Active
+CRT00038,EMP00266,Databricks Certified Data Engineer,Databricks,2026-03-12,2029-03-11,Active
+CRT00039,EMP00337,Prosci Change Management Certification,Prosci,2025-12-13,,Active
+CRT00040,EMP00080,AWS Certified Solutions Architect,Amazon Web Services,2024-02-25,,Active
+CRT00041,EMP00301,Microsoft Certified: Azure Developer Associate,Microsoft,2026-02-09,2028-02-09,Active
+CRT00042,EMP00183,HubSpot Sales Software Certification,HubSpot Academy,2025-05-24,2027-05-24,Active
+CRT00043,EMP00046,ACCA Diploma in Financial Management,ACCA,2025-08-20,2027-08-20,Active
+CRT00044,EMP00561,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-08-13,,Active
+CRT00045,EMP00030,AWS Certified Machine Learning - Specialty,Amazon Web Services,2023-03-02,2025-03-01,Expired
+CRT00046,EMP00210,Certified Kubernetes Administrator,The Linux Foundation,2026-04-12,2028-04-11,Active
+CRT00047,EMP00200,AWS Certified Machine Learning - Specialty,Amazon Web Services,2025-09-05,,Active
+CRT00048,EMP00519,Certified Scrum Product Owner,Scrum Alliance,2026-11-21,2029-11-20,Active
+CRT00049,EMP00350,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-07-31,2028-07-30,Active
+CRT00050,EMP00331,PMI Project Management Professional (PMP),Project Management Institute,2026-07-22,,Active
+CRT00051,EMP00112,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2025-05-01,2027-05-01,Active
+CRT00052,EMP00563,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-12-13,2029-12-12,Active
+CRT00053,EMP00502,Microsoft Certified: Azure Developer Associate,Microsoft,2026-12-01,,Active
+CRT00054,EMP00280,Microsoft Certified: Azure Developer Associate,Microsoft,2026-11-02,,Active
+CRT00055,EMP00315,SHRM Certified Professional,Society for Human Resource Management,2026-02-19,2028-02-19,Active
+CRT00056,EMP00541,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-12-13,2029-12-12,Active
+CRT00057,EMP00229,AWS Certified Solutions Architect,Amazon Web Services,2026-08-09,2028-08-08,Active
+CRT00058,EMP00432,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-12-02,2029-12-01,Active
+CRT00059,EMP00509,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-10-01,,Active
+CRT00060,EMP00148,Certified Professional in Learning and Performance,Association for Talent Development,2026-11-02,2029-11-01,Active
+CRT00061,EMP00250,HubSpot Sales Software Certification,HubSpot Academy,2026-07-21,2029-07-20,Active
+CRT00062,EMP00413,Databricks Certified Data Engineer,Databricks,2026-12-14,2029-12-13,Active
+CRT00063,EMP00060,Google Professional Data Engineer,Google Cloud,2026-07-03,,Active
+CRT00064,EMP00392,Google Professional Data Engineer,Google Cloud,2026-09-13,,Active
+CRT00065,EMP00381,PMI Project Management Professional (PMP),Project Management Institute,2026-12-30,2028-12-29,Active
+CRT00066,EMP00484,AWS Certified Solutions Architect,Amazon Web Services,2026-09-12,,Active
+CRT00067,EMP00533,AWS Certified Solutions Architect,Amazon Web Services,2026-10-29,2029-10-28,Active
+CRT00068,EMP00431,HubSpot Sales Software Certification,HubSpot Academy,2026-11-06,2029-11-05,Active
+CRT00069,EMP00225,Databricks Certified Data Engineer,Databricks,2026-04-12,2029-04-11,Active
+CRT00070,EMP00428,Google Professional Data Engineer,Google Cloud,2026-10-13,,Active
+CRT00071,EMP00385,Google Professional Data Engineer,Google Cloud,2026-12-06,,Active
+CRT00072,EMP00124,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2025-08-08,,Active
+CRT00073,EMP00127,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-01-25,,Active
+CRT00074,EMP00031,Google Professional Data Engineer,Google Cloud,2023-07-22,2025-07-21,Expired
+CRT00075,EMP00138,Databricks Certified Data Engineer,Databricks,2026-07-01,2028-06-30,Active
+CRT00076,EMP00073,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-09-23,2029-09-22,Active
+CRT00077,EMP00247,PMI Project Management Professional (PMP),Project Management Institute,2026-04-26,,Active
+CRT00078,EMP00275,PMI Project Management Professional (PMP),Project Management Institute,2026-08-02,,Active
+CRT00079,EMP00184,Microsoft Certified: Azure Developer Associate,Microsoft,2026-07-07,2029-07-06,Active
+CRT00080,EMP00267,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-07-11,2028-07-10,Active
+CRT00081,EMP00244,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2025-11-05,,Active
+CRT00082,EMP00116,Google Professional Data Engineer,Google Cloud,2025-03-04,,Active
+CRT00083,EMP00518,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-06-12,,Active
+CRT00084,EMP00391,CFA Institute Investment Foundations,CFA Institute,2026-12-26,,Active
+CRT00085,EMP00104,Certified Kubernetes Administrator,The Linux Foundation,2026-04-08,2029-04-07,Active
+CRT00086,EMP00346,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-06-03,2028-06-02,Active
+CRT00087,EMP00057,AWS Certified Solutions Architect,Amazon Web Services,2026-01-31,,Active
+CRT00088,EMP00265,AWS Certified Solutions Architect,Amazon Web Services,2025-05-10,2027-05-10,Active
+CRT00089,EMP00264,Certified Kubernetes Administrator,The Linux Foundation,2025-11-29,,Active
+CRT00090,EMP00111,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-10-24,2029-10-23,Active
+CRT00091,EMP00539,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-11-30,2029-11-29,Active
+CRT00092,EMP00059,Databricks Certified Data Engineer,Databricks,2026-02-11,2028-02-11,Active
+CRT00093,EMP00450,Certified Kubernetes Administrator,The Linux Foundation,2026-11-04,,Active
+CRT00094,EMP00024,AWS Certified Machine Learning - Specialty,Amazon Web Services,2024-05-28,,Active
+CRT00095,EMP00499,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-09-06,,Active
+CRT00096,EMP00011,Certified Kubernetes Administrator,The Linux Foundation,2022-05-19,,Active
+CRT00097,EMP00405,AWS Certified Solutions Architect,Amazon Web Services,2026-11-17,2028-11-16,Active
+CRT00098,EMP00308,Databricks Certified Data Engineer,Databricks,2025-08-09,2027-08-09,Active
+CRT00099,EMP00383,AWS Certified Solutions Architect,Amazon Web Services,2026-12-24,2028-12-23,Active
+CRT00100,EMP00074,AWS Certified Machine Learning - Specialty,Amazon Web Services,2024-11-26,,Active
+CRT00101,EMP00068,Google Professional Data Engineer,Google Cloud,2024-04-15,2026-04-15,Expired
+CRT00102,EMP00356,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-10-31,2029-10-30,Active
+CRT00103,EMP00329,Google Professional Data Engineer,Google Cloud,2026-03-29,2029-03-28,Active
+CRT00104,EMP00261,HubSpot Sales Software Certification,HubSpot Academy,2026-07-04,,Active
+CRT00105,EMP00307,Databricks Certified Data Engineer,Databricks,2026-06-20,2028-06-19,Active
+CRT00106,EMP00316,Pragmatic Institute Product Management Certificate,Pragmatic Institute,2026-02-06,,Active
+CRT00107,EMP00287,Prosci Change Management Certification,Prosci,2026-08-30,2029-08-29,Active
+CRT00108,EMP00128,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-06-30,,Active
+CRT00109,EMP00133,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-06-16,,Active
+CRT00110,EMP00524,Microsoft Certified: Azure Developer Associate,Microsoft,2026-06-06,2028-06-05,Active
+CRT00111,EMP00020,Databricks Certified Data Engineer,Databricks,2026-10-16,2029-10-15,Active
+CRT00112,EMP00465,Google Professional Data Engineer,Google Cloud,2026-08-22,,Active
+CRT00113,EMP00107,AWS Certified Machine Learning - Specialty,Amazon Web Services,2025-03-31,,Active
+CRT00114,EMP00235,Databricks Certified Data Engineer,Databricks,2025-10-23,2028-10-22,Active
+CRT00115,EMP00527,HubSpot Sales Software Certification,HubSpot Academy,2026-12-25,2028-12-24,Active
+CRT00116,EMP00166,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2025-05-03,,Active
+CRT00117,EMP00572,Certified Scrum Product Owner,Scrum Alliance,2026-09-13,,Active
+CRT00118,EMP00037,Google Professional Data Engineer,Google Cloud,2023-06-13,,Active
+CRT00119,EMP00406,Certified Kubernetes Administrator,The Linux Foundation,2026-09-27,2029-09-26,Active
+CRT00120,EMP00062,CFA Institute Investment Foundations,CFA Institute,2025-07-26,2027-07-26,Active
+CRT00121,EMP00199,AWS Certified Solutions Architect,Amazon Web Services,2026-11-10,,Active
+CRT00122,EMP00015,Google Professional Data Engineer,Google Cloud,2025-07-05,2028-07-04,Active
+CRT00123,EMP00208,Databricks Certified Data Engineer,Databricks,2026-02-03,,Active
+CRT00124,EMP00493,Databricks Certified Data Engineer,Databricks,2026-12-15,2029-12-14,Active
+CRT00125,EMP00241,Databricks Certified Data Engineer,Databricks,2026-09-06,2028-09-05,Active
+CRT00126,EMP00421,Prosci Change Management Certification,Prosci,2026-08-25,,Active
+CRT00127,EMP00304,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-12-11,,Active
+CRT00128,EMP00321,AWS Certified Machine Learning - Specialty,Amazon Web Services,2026-08-17,2028-08-16,Active
+CRT00129,EMP00189,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2024-11-19,2027-11-19,Active
+CRT00130,EMP00136,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-07-08,,Active
+CRT00131,EMP00216,Prosci Change Management Certification,Prosci,2026-11-21,2028-11-20,Active
+CRT00132,EMP00289,CFA Institute Investment Foundations,CFA Institute,2026-03-20,2028-03-19,Active
+CRT00133,EMP00008,Microsoft Certified: Azure Developer Associate,Microsoft,2024-10-10,,Active
+CRT00134,EMP00471,Microsoft Certified: Azure Developer Associate,Microsoft,2026-04-09,2029-04-08,Active
+CRT00135,EMP00551,Google Professional Data Engineer,Google Cloud,2026-12-27,2029-12-26,Active
+CRT00136,EMP00214,Pragmatic Institute Product Management Certificate,Pragmatic Institute,2025-10-22,,Active
+CRT00137,EMP00227,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-01-13,,Active
+CRT00138,EMP00399,Certified Kubernetes Administrator,The Linux Foundation,2026-12-16,2029-12-15,Active
+CRT00139,EMP00065,AWS Certified Machine Learning - Specialty,Amazon Web Services,2025-07-17,2028-07-16,Active
+CRT00140,EMP00537,Prosci Change Management Certification,Prosci,2026-12-29,2028-12-28,Active
+CRT00141,EMP00201,Prosci Change Management Certification,Prosci,2026-04-25,2029-04-24,Active
+CRT00142,EMP00564,HubSpot Sales Software Certification,HubSpot Academy,2026-07-15,2028-07-14,Active
+CRT00143,EMP00412,HubSpot Sales Software Certification,HubSpot Academy,2026-09-07,2028-09-06,Active
+CRT00144,EMP00110,AWS Certified Solutions Architect,Amazon Web Services,2025-06-28,,Active
+CRT00145,EMP00066,SHRM Certified Professional,Society for Human Resource Management,2024-05-20,,Active
+CRT00146,EMP00531,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-08-10,2029-08-09,Active
+CRT00147,EMP00102,Microsoft Certified: Azure Developer Associate,Microsoft,2026-07-12,,Active
+CRT00148,EMP00366,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-10-02,,Active
+CRT00149,EMP00240,DeepLearning.AI TensorFlow Developer,DeepLearning.AI,2026-07-10,,Active
+CRT00150,EMP00038,Databricks Certified Data Engineer,Databricks,2026-03-15,,Active

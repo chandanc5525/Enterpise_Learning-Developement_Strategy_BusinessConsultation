@@ -1,0 +1,11 @@
+goal_id,goal_year,goal_title,goal_category,owner_department_id,target_metric,target_value
+ORG001,2022,Establish Core Delivery Capability,Growth,DEP010,Number of active client engagements,10
+ORG002,2022,Build Foundational L&D Infrastructure,Capability Building,DEP013,% new hires completing onboarding within 2 weeks,90
+ORG003,2023,Scale Data Science Delivery Bench,Growth,DEP002,Headcount in Data Science practice,60
+ORG004,2023,Launch Generative AI Practice,Innovation,DEP004,Number of employees certified in Generative AI fundamentals,40
+ORG005,2024,Scale Agentic AI Delivery Capability,Capability Building,DEP005,% employees certified in Agentic AI,60
+ORG006,2024,Improve Employee Retention,Efficiency,DEP012,Voluntary attrition rate (%),12
+ORG007,2025,Achieve Cloud-Native Delivery Standard,Efficiency,DEP007,% of projects delivered on cloud-native architecture,85
+ORG008,2025,Expand Client Satisfaction Leadership,Client Satisfaction,DEP010,Average client satisfaction score,90
+ORG009,2026,Reach 500-Employee Scale with Sustained Quality,Growth,DEP012,Year-end active headcount,500
+ORG010,2026,Institutionalize Agentic AI Centre of Excellence,Innovation,DEP005,Number of agentic AI solutions in production,15

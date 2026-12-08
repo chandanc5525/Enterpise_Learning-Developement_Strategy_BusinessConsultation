@@ -1,0 +1,31 @@
+program_id,program_name,program_category,delivery_mode,duration_hours,target_skill_id,launch_date,is_mandatory,program_cost_inr
+TRN001,Python for Data Professionals,Technical,Blended,16,SKL001,2022-02-01,False,80000
+TRN002,SQL and Data Modelling Bootcamp,Technical,Virtual Live,12,SKL002,2022-02-01,False,60000
+TRN003,Machine Learning Foundations,Technical,Blended,24,SKL005,2022-04-01,False,120000
+TRN004,Deep Learning with PyTorch,Technical,Blended,24,SKL006,2022-07-01,False,140000
+TRN005,MLOps in Practice,Technical,Blended,20,SKL009,2023-03-01,False,130000
+TRN006,Generative AI Fundamentals,Technical,Blended,16,SKL011,2023-08-01,False,150000
+TRN007,Prompt Engineering Masterclass,Technical,Virtual Live,8,SKL012,2023-09-01,False,60000
+TRN008,Building RAG Applications,Technical,Blended,20,SKL013,2024-01-01,False,160000
+TRN009,Agentic AI Fundamentals,Technical,Blended,24,SKL016,2024-07-01,False,180000
+TRN010,Advanced Multi-Agent Systems,Technical,Blended,20,SKL018,2025-02-01,False,190000
+TRN011,Cloud Architecture on AWS,Technical,Blended,24,SKL024,2022-03-01,False,140000
+TRN012,Kubernetes for Engineers,Technical,Virtual Live,16,SKL027,2022-08-01,False,100000
+TRN013,Data Engineering with Spark & Airflow,Technical,Blended,24,SKL022,2022-06-01,False,140000
+TRN014,FastAPI for Production Systems,Technical,Virtual Live,12,SKL032,2023-02-01,False,70000
+TRN015,System Design Deep Dive,Technical,Classroom,16,SKL034,2022-09-01,False,110000
+TRN016,New Manager Essentials,Leadership,Classroom,16,SKL044,2022-05-01,False,90000
+TRN017,Leading High-Performing Teams,Leadership,Blended,20,SKL044,2023-04-01,False,130000
+TRN018,Strategic Thinking for Leaders,Leadership,Classroom,12,SKL045,2023-10-01,False,100000
+TRN019,Coaching Skills for Managers,Leadership,Classroom,12,SKL048,2024-03-01,False,95000
+TRN020,Change Leadership Programme,Leadership,Blended,16,SKL047,2024-05-01,False,120000
+TRN021,Information Security Awareness,Compliance,Self-Paced,2,,2022-01-15,True,5000
+TRN022,POSH Compliance Training,Compliance,Self-Paced,2,,2022-01-15,True,5000
+TRN023,Data Privacy and GDPR Essentials,Compliance,Self-Paced,3,SKL035,2023-01-01,True,8000
+TRN024,Code of Conduct and Ethics,Compliance,Self-Paced,1,,2022-01-15,True,3000
+TRN025,New Hire Onboarding Programme,Onboarding,Blended,20,,2022-01-15,True,40000
+TRN026,Effective Business Communication,Soft Skills,Classroom,12,SKL049,2022-06-01,False,70000
+TRN027,Client-Facing Consulting Skills,Soft Skills,Classroom,16,SKL038,2022-07-01,False,95000
+TRN028,Agile and Scrum Practitioner,Technical,Virtual Live,12,SKL040,2022-05-01,False,65000
+TRN029,Financial Modelling for Non-Finance Managers,Functional,Classroom,12,SKL043,2023-05-01,False,85000
+TRN030,Instructional Design for Trainers,Functional,Blended,16,SKL042,2022-11-01,False,100000

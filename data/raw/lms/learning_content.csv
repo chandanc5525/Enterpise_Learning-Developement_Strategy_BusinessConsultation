@@ -1,0 +1,63 @@
+content_id,course_id,content_title,content_type,sequence_number,duration_minutes
+LCN0001,CRS001,Variables and Data Types,Video,1,20
+LCN0002,CRS001,Control Flow,Reading,2,20
+LCN0003,CRS001,Functions and Modules,Quiz,3,20
+LCN0004,CRS002,Indexing Strategies,Video,1,22
+LCN0005,CRS002,Query Execution Plans,Reading,2,22
+LCN0006,CRS003,Supervised vs Unsupervised Learning,Video,1,30
+LCN0007,CRS003,Model Evaluation Metrics,Reading,2,30
+LCN0008,CRS003,Overfitting and Regularization,Quiz,3,30
+LCN0009,CRS004,Neural Network Fundamentals,Video,1,40
+LCN0010,CRS004,Convolutional Networks,Reading,2,40
+LCN0011,CRS004,Recurrent Networks,Quiz,3,40
+LCN0012,CRS005,Transformer Architecture,Video,1,30
+LCN0013,CRS005,Tokenization and Embeddings,Reading,2,30
+LCN0014,CRS005,LLM Use Cases,Quiz,3,30
+LCN0015,CRS006,Prompt Patterns,Video,1,20
+LCN0016,CRS006,Few-Shot Prompting,Reading,2,20
+LCN0017,CRS006,Evaluating Prompt Quality,Quiz,3,20
+LCN0018,CRS007,RAG Architecture Overview,Video,1,30
+LCN0019,CRS007,Chunking and Embedding Strategies,Reading,2,30
+LCN0020,CRS007,Evaluating Retrieval Quality,Quiz,3,30
+LCN0021,CRS008,When to Fine-Tune vs Prompt,Video,1,40
+LCN0022,CRS008,LoRA and PEFT Methods,Reading,2,40
+LCN0023,CRS008,Evaluation and Guardrails,Quiz,3,40
+LCN0024,CRS009,Graph-Based Agent Orchestration,Video,1,30
+LCN0025,CRS009,State Management in LangGraph,Reading,2,30
+LCN0026,CRS009,Building Your First Agent,Quiz,3,30
+LCN0027,CRS010,Planner-Executor Pattern,Video,1,30
+LCN0028,CRS010,Tool-Using Agents,Reading,2,30
+LCN0029,CRS010,Multi-Agent Collaboration,Quiz,3,30
+LCN0030,CRS011,Core AWS Services,Video,1,40
+LCN0031,CRS011,Security and IAM Basics,Reading,2,40
+LCN0032,CRS011,Cost Management,Quiz,3,40
+LCN0033,CRS012,Container Fundamentals,Video,1,30
+LCN0034,CRS012,Building Docker Images,Reading,2,30
+LCN0035,CRS013,"Pods, Deployments and Services",Video,1,45
+LCN0036,CRS013,Scaling and Self-Healing,Reading,2,45
+LCN0037,CRS014,Pipeline Stages,Video,1,30
+LCN0038,CRS014,Automated Testing in CI/CD,Reading,2,30
+LCN0039,CRS015,Building Your First API,Video,1,30
+LCN0040,CRS015,Request Validation with Pydantic,Reading,2,30
+LCN0041,CRS016,Batch vs Streaming Pipelines,Video,1,45
+LCN0042,CRS016,Idempotency and Retries,Reading,2,45
+LCN0043,CRS017,Influence and Persuasion,Video,1,22
+LCN0044,CRS017,Cross-Functional Collaboration,Reading,2,22
+LCN0045,CRS018,Feedback Models,Video,1,22
+LCN0046,CRS018,Difficult Conversations,Reading,2,22
+LCN0047,CRS019,Phishing and Social Engineering,Video,1,10
+LCN0048,CRS019,Password and Access Hygiene,Reading,2,10
+LCN0049,CRS019,Incident Reporting,Quiz,3,10
+LCN0050,CRS020,Understanding POSH Policy,Video,1,15
+LCN0051,CRS020,Reporting Mechanisms,Reading,2,15
+LCN0052,CRS021,Personal Data and Consent,Video,1,22
+LCN0053,CRS021,Data Minimization Principles,Reading,2,22
+LCN0054,CRS022,Workplace Ethics,Video,1,10
+LCN0055,CRS022,Conflict of Interest,Reading,2,10
+LCN0056,CRS023,Company Overview and Values,Video,1,20
+LCN0057,CRS023,Tools and Systems Walkthrough,Reading,2,20
+LCN0058,CRS023,Your First 30 Days,Quiz,3,20
+LCN0059,CRS024,Structuring Written Communication,Video,1,22
+LCN0060,CRS024,Writing for Executive Audiences,Reading,2,22
+LCN0061,CRS025,Scrum Roles and Ceremonies,Video,1,30
+LCN0062,CRS025,Writing Effective User Stories,Reading,2,30

@@ -1,0 +1,19 @@
+trainer_id,trainer_name,trainer_type,employee_id,vendor_id,primary_expertise_domain,years_of_experience,standard_day_rate_inr
+TRR001,Arin Bhagat,Internal,EMP00339,,Agentic AI,9,
+TRR002,Advika Lalla,Internal,EMP00500,,Product Management,7,
+TRR003,Yashoda Ratta,Internal,EMP00185,,Consulting,12,
+TRR004,Omaja Bhalla,Internal,EMP00035,,Agentic AI,10,
+TRR005,Nidra Mangat,Internal,EMP00207,,Agentic AI,17,
+TRR006,Chatura Kaur,Internal,EMP00504,,Agentic AI,10,
+TRR007,Frederick Gill,Internal,EMP00461,,Software Engineering,12,
+TRR008,Jagvi Sha,Internal,EMP00268,,Agentic AI,11,
+TRR009,Urvashi Mittal,Internal,EMP00144,,Learning and Development,12,
+TRR010,Nirja Sane,Internal,EMP00569,,Consulting,7,
+TRR011,Varsha Kari,Internal,EMP00565,,Agentic AI,14,
+TRR012,Andrew Pingle,Internal,EMP00162,,Agentic AI,14,
+TRR013,Dakshesh Bhattacharyya,Internal,EMP00347,,Agentic AI,6,
+TRR014,Xavier Khare,Internal,EMP00237,,Software Engineering,6,
+TRR015,Girik Sankaran,External,,VEN001,Agentic AI,17,35000.0
+TRR016,Gopal Pradhan,External,,VEN002,Generative AI,10,50000.0
+TRR017,Kalpit Bhasin,External,,VEN003,Data Science,6,35000.0
+TRR018,Forum Das,External,,VEN013,Cloud Engineering,16,35000.0

@@ -1,0 +1,31 @@
+technology_id,technology_name,category,related_skill_id,adoption_date,is_strategic
+TEC001,Python,Language,SKL001,2022-01-01,True
+TEC002,PostgreSQL,Database,SKL002,2022-01-01,False
+TEC003,Snowflake,Database,SKL020,2023-02-01,True
+TEC004,Apache Spark,Framework,SKL022,2022-05-01,False
+TEC005,Apache Airflow,Orchestration Tool,SKL023,2022-07-01,False
+TEC006,TensorFlow,Framework,SKL006,2022-03-01,False
+TEC007,PyTorch,Framework,SKL006,2022-03-01,True
+TEC008,Scikit-learn,Framework,SKL005,2022-01-01,False
+TEC009,Hugging Face Transformers,Framework,SKL011,2023-06-01,True
+TEC010,OpenAI API,Framework,SKL011,2023-06-01,True
+TEC011,Anthropic Claude API,Framework,SKL011,2024-01-01,True
+TEC012,LangChain,Orchestration Tool,SKL015,2024-01-01,True
+TEC013,LangGraph,Orchestration Tool,SKL016,2024-06-01,True
+TEC014,LangSmith,Framework,SKL017,2024-07-01,False
+TEC015,Pinecone,Database,SKL019,2024-02-01,False
+TEC016,ChromaDB,Database,SKL019,2024-03-01,False
+TEC017,Weaviate,Database,SKL019,2024-09-01,False
+TEC018,AWS,Cloud Platform,SKL024,2022-01-01,True
+TEC019,Microsoft Azure,Cloud Platform,SKL025,2022-04-01,True
+TEC020,Google Cloud Platform,Cloud Platform,SKL026,2023-01-01,False
+TEC021,Docker,Framework,SKL028,2022-01-01,True
+TEC022,Kubernetes,Orchestration Tool,SKL027,2022-06-01,True
+TEC023,Jenkins,Framework,SKL029,2022-03-01,False
+TEC024,GitHub Actions,Framework,SKL029,2023-01-01,True
+TEC025,FastAPI,Framework,SKL032,2023-01-01,True
+TEC026,React,Framework,SKL033,2022-04-01,False
+TEC027,MLflow,Framework,SKL009,2023-02-01,False
+TEC028,FLAML AutoML,Framework,SKL009,2024-04-01,False
+TEC029,Streamlit,Framework,SKL032,2023-03-01,False
+TEC030,Power BI,Framework,SKL036,2022-02-01,False

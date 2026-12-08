@@ -1,0 +1,15 @@
+department_id,department_name,division,department_head_employee_id,location_id,date_established,annual_budget_inr,is_active
+DEP001,Artificial Intelligence,Technology,EMP00035,LOC001,2022-01-01,,True
+DEP002,Data Science,Technology,EMP00188,LOC001,2022-01-01,,True
+DEP003,Machine Learning Engineering,Technology,EMP00038,LOC001,2022-01-01,,True
+DEP004,Generative AI,Technology,EMP00097,LOC001,2022-01-01,,True
+DEP005,Agentic AI,Technology,EMP00023,LOC001,2022-01-01,,True
+DEP006,Data Engineering,Technology,EMP00031,LOC001,2022-01-01,,True
+DEP007,Cloud Engineering,Technology,EMP00021,LOC001,2022-01-01,,True
+DEP008,Software Development,Technology,EMP00077,LOC001,2022-01-01,,True
+DEP009,Product Management,Product,EMP00131,LOC001,2022-01-01,,True
+DEP010,Technology Consulting,Consulting,EMP00135,LOC001,2022-01-01,,True
+DEP011,Sales and Marketing,Business,EMP00297,LOC001,2022-01-01,,True
+DEP012,Human Resources,Corporate,EMP00014,LOC001,2022-01-01,,True
+DEP013,Learning and Development,Corporate,EMP00069,LOC001,2022-01-01,,True
+DEP014,Finance and Operations,Corporate,EMP00411,LOC001,2022-01-01,,True

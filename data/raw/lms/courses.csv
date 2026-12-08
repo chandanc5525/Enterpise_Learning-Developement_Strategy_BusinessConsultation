@@ -1,0 +1,26 @@
+course_id,course_title,course_category,related_skill_id,duration_minutes,difficulty_level,publish_date,is_mandatory
+CRS001,Python Basics Refresher,Technical,SKL001,60,Beginner,2022-02-01,False
+CRS002,SQL Query Optimization,Technical,SKL002,45,Intermediate,2022-03-01,False
+CRS003,Introduction to Machine Learning,Technical,SKL005,90,Beginner,2022-05-01,False
+CRS004,Deep Learning Essentials,Technical,SKL006,120,Intermediate,2022-08-01,False
+CRS005,Introduction to Large Language Models,Technical,SKL011,90,Beginner,2023-07-01,False
+CRS006,Prompt Engineering in Practice,Technical,SKL012,60,Beginner,2023-08-01,False
+CRS007,Introduction to Retrieval-Augmented Generation,Technical,SKL013,90,Intermediate,2023-11-15,False
+CRS008,Fine-Tuning Large Language Models,Technical,SKL014,120,Advanced,2024-02-15,False
+CRS009,Getting Started with LangGraph,Technical,SKL016,90,Intermediate,2024-06-15,False
+CRS010,Agentic AI Design Patterns,Technical,SKL017,90,Advanced,2024-09-01,False
+CRS011,AWS Cloud Practitioner Essentials,Technical,SKL024,120,Beginner,2022-04-01,False
+CRS012,Docker and Containers 101,Technical,SKL028,60,Beginner,2022-02-15,False
+CRS013,Kubernetes Fundamentals,Technical,SKL027,90,Intermediate,2022-07-01,False
+CRS014,CI/CD Pipeline Design,Technical,SKL029,60,Intermediate,2022-09-01,False
+CRS015,FastAPI Quickstart,Technical,SKL032,60,Beginner,2023-02-15,False
+CRS016,Data Pipeline Design Patterns,Technical,SKL020,90,Intermediate,2022-04-15,False
+CRS017,Leading Without Authority,Leadership,SKL044,45,Beginner,2023-01-01,False
+CRS018,Effective Feedback Conversations,Leadership,SKL048,45,Beginner,2022-06-15,False
+CRS019,Information Security Awareness,Compliance,,30,Beginner,2022-01-15,True
+CRS020,POSH: Prevention of Sexual Harassment,Compliance,,30,Beginner,2022-01-15,True
+CRS021,Data Privacy Fundamentals,Compliance,SKL035,45,Beginner,2023-01-15,True
+CRS022,Code of Conduct Essentials,Compliance,,20,Beginner,2022-01-15,True
+CRS023,Welcome Aboard: New Hire Orientation,Onboarding,,60,Beginner,2022-01-15,True
+CRS024,Business Writing Essentials,Product,SKL049,45,Beginner,2022-05-15,False
+CRS025,Agile Fundamentals,Product,SKL040,60,Beginner,2022-05-01,False

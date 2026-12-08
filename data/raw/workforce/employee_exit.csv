@@ -1,0 +1,74 @@
+exit_id,employee_id,last_working_date,exit_type,exit_reason,exit_interview_conducted,rehire_eligible,tenure_months
+EXT00001,EMP00003,2026-10-01,Voluntary,Better Opportunity,True,True,48
+EXT00002,EMP00007,2023-01-18,Voluntary,Compensation,True,True,8
+EXT00003,EMP00009,2024-02-27,Involuntary,Restructuring,True,False,16
+EXT00004,EMP00011,2025-10-25,Voluntary,Better Opportunity,False,True,44
+EXT00005,EMP00012,2023-09-20,Voluntary,Relocation,True,True,20
+EXT00006,EMP00015,2023-08-22,Voluntary,Compensation,False,True,15
+EXT00007,EMP00025,2025-12-27,Voluntary,Better Opportunity,True,True,38
+EXT00008,EMP00026,2026-06-14,End of Contract,Other,True,True,50
+EXT00009,EMP00028,2023-02-15,Voluntary,Better Opportunity,False,True,12
+EXT00010,EMP00029,2024-10-01,Voluntary,Relocation,True,True,32
+EXT00011,EMP00030,2023-09-14,Involuntary,Restructuring,True,False,18
+EXT00012,EMP00032,2025-01-23,Voluntary,Better Opportunity,True,True,34
+EXT00013,EMP00034,2023-08-20,Involuntary,Performance,True,True,16
+EXT00014,EMP00036,2025-09-16,Voluntary,Other,True,True,43
+EXT00015,EMP00039,2026-05-08,Voluntary,Relocation,True,True,47
+EXT00016,EMP00042,2024-04-11,Involuntary,Restructuring,True,False,17
+EXT00017,EMP00043,2026-03-16,Voluntary,Better Opportunity,True,True,41
+EXT00018,EMP00046,2026-04-25,Voluntary,Better Opportunity,True,True,32
+EXT00019,EMP00048,2025-06-19,End of Contract,Other,False,True,23
+EXT00020,EMP00052,2024-03-26,Voluntary,Relocation,True,True,14
+EXT00021,EMP00054,2024-02-22,Voluntary,Compensation,True,True,6
+EXT00022,EMP00057,2024-04-19,Voluntary,Better Opportunity,True,True,8
+EXT00023,EMP00058,2025-02-13,Voluntary,Better Opportunity,True,True,18
+EXT00024,EMP00059,2026-11-26,End of Contract,Other,True,True,41
+EXT00025,EMP00062,2025-04-07,End of Contract,Other,False,True,22
+EXT00026,EMP00065,2026-07-19,Voluntary,Better Opportunity,True,True,41
+EXT00027,EMP00066,2026-07-17,Voluntary,Compensation,True,True,32
+EXT00028,EMP00070,2025-12-03,Voluntary,Better Opportunity,True,True,26
+EXT00029,EMP00072,2026-06-08,Voluntary,Compensation,True,True,35
+EXT00030,EMP00074,2025-02-17,End of Contract,Other,True,True,22
+EXT00031,EMP00075,2025-03-26,End of Contract,Other,True,True,24
+EXT00032,EMP00076,2024-11-20,End of Contract,Other,True,True,14
+EXT00033,EMP00078,2025-05-18,Voluntary,Compensation,True,True,22
+EXT00034,EMP00082,2025-06-01,End of Contract,Other,True,True,20
+EXT00035,EMP00086,2026-11-26,Voluntary,Better Opportunity,True,True,37
+EXT00036,EMP00089,2024-01-26,Voluntary,Better Opportunity,True,True,1
+EXT00037,EMP00091,2025-06-02,Voluntary,Compensation,True,True,27
+EXT00038,EMP00094,2024-02-28,Involuntary,Restructuring,True,False,4
+EXT00039,EMP00099,2026-08-01,Voluntary,Better Opportunity,True,True,21
+EXT00040,EMP00103,2026-02-17,Voluntary,Relocation,True,True,20
+EXT00041,EMP00106,2025-01-06,End of Contract,Other,True,True,3
+EXT00042,EMP00111,2025-02-10,Voluntary,Compensation,True,True,12
+EXT00043,EMP00113,2026-10-06,Voluntary,Relocation,True,True,28
+EXT00044,EMP00117,2025-10-05,Involuntary,Performance,True,True,11
+EXT00045,EMP00119,2025-04-19,Involuntary,Performance,True,True,13
+EXT00046,EMP00122,2026-04-19,Voluntary,Better Opportunity,False,True,27
+EXT00047,EMP00133,2025-07-22,Involuntary,Restructuring,True,True,8
+EXT00048,EMP00143,2026-03-03,End of Contract,Other,True,True,26
+EXT00049,EMP00147,2026-10-28,Voluntary,Relocation,True,True,31
+EXT00050,EMP00150,2025-08-28,Voluntary,Better Opportunity,True,True,10
+EXT00051,EMP00152,2026-04-02,Involuntary,Performance,True,False,19
+EXT00052,EMP00160,2025-06-13,Involuntary,Performance,True,False,7
+EXT00053,EMP00170,2026-08-22,Voluntary,Better Opportunity,True,True,31
+EXT00054,EMP00174,2025-12-19,Voluntary,Relocation,True,True,18
+EXT00055,EMP00182,2025-04-27,Voluntary,Compensation,False,True,6
+EXT00056,EMP00184,2026-07-22,Voluntary,Better Opportunity,True,True,22
+EXT00057,EMP00192,2025-01-03,Voluntary,Compensation,True,True,2
+EXT00058,EMP00212,2026-01-24,Voluntary,Compensation,True,True,7
+EXT00059,EMP00228,2026-02-09,Voluntary,Compensation,True,True,9
+EXT00060,EMP00235,2026-09-18,Voluntary,Better Opportunity,True,True,20
+EXT00061,EMP00238,2026-04-15,End of Contract,Other,True,True,10
+EXT00062,EMP00244,2026-07-19,Voluntary,Compensation,True,True,16
+EXT00063,EMP00261,2026-10-09,Voluntary,Relocation,True,True,13
+EXT00064,EMP00267,2026-09-17,Voluntary,Better Opportunity,False,True,16
+EXT00065,EMP00280,2026-02-26,Voluntary,Relocation,True,True,3
+EXT00066,EMP00292,2026-12-22,End of Contract,Other,True,True,12
+EXT00067,EMP00299,2026-07-12,Voluntary,Compensation,True,True,16
+EXT00068,EMP00305,2026-05-08,Voluntary,Compensation,True,True,10
+EXT00069,EMP00320,2026-02-18,Voluntary,Compensation,False,True,3
+EXT00070,EMP00344,2026-06-03,Voluntary,Compensation,True,True,11
+EXT00071,EMP00346,2026-05-18,Involuntary,Performance,True,False,8
+EXT00072,EMP00350,2026-11-23,Voluntary,Better Opportunity,True,True,13
+EXT00073,EMP00353,2026-09-19,Voluntary,Better Opportunity,True,True,19

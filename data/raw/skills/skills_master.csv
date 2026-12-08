@@ -1,0 +1,53 @@
+skill_id,skill_name,skill_category,skill_domain,proficiency_scale,date_added,is_emerging_skill
+SKL001,Python Programming,Technical,Software Engineering,1-5,2022-01-10,False
+SKL002,SQL,Technical,Data Engineering,1-5,2022-01-10,False
+SKL003,Data Visualization,Technical,Data Science,1-5,2022-01-10,False
+SKL004,Statistical Analysis,Technical,Data Science,1-5,2022-01-10,False
+SKL005,Machine Learning Fundamentals,Technical,Machine Learning,1-5,2022-01-10,False
+SKL006,Deep Learning,Technical,Machine Learning,1-5,2022-03-01,False
+SKL007,Natural Language Processing,Technical,Machine Learning,1-5,2022-06-01,False
+SKL008,Computer Vision,Technical,Machine Learning,1-5,2022-09-01,False
+SKL009,MLOps,Technical,Machine Learning,1-5,2023-01-15,False
+SKL010,Feature Engineering,Technical,Data Science,1-5,2022-04-01,False
+SKL011,Large Language Models,Technical,Generative AI,1-5,2023-06-01,True
+SKL012,Prompt Engineering,Technical,Generative AI,1-5,2023-07-01,True
+SKL013,Retrieval-Augmented Generation,Technical,Generative AI,1-5,2023-11-01,True
+SKL014,Fine-Tuning LLMs,Technical,Generative AI,1-5,2024-02-01,True
+SKL015,LangChain Development,Technical,Generative AI,1-5,2024-01-01,True
+SKL016,LangGraph Orchestration,Technical,Agentic AI,1-5,2024-06-01,True
+SKL017,Agentic AI Design Patterns,Technical,Agentic AI,1-5,2024-08-01,True
+SKL018,Multi-Agent Systems,Technical,Agentic AI,1-5,2025-01-01,True
+SKL019,Vector Databases,Technical,Data Engineering,1-5,2024-02-01,True
+SKL020,Data Pipeline Engineering,Technical,Data Engineering,1-5,2022-02-01,False
+SKL021,ETL/ELT Development,Technical,Data Engineering,1-5,2022-02-01,False
+SKL022,Apache Spark,Technical,Data Engineering,1-5,2022-05-01,False
+SKL023,Apache Airflow,Technical,Data Engineering,1-5,2022-07-01,False
+SKL024,AWS Cloud Architecture,Technical,Cloud Engineering,1-5,2022-01-10,False
+SKL025,Azure Cloud Architecture,Technical,Cloud Engineering,1-5,2022-04-01,False
+SKL026,Google Cloud Platform,Technical,Cloud Engineering,1-5,2023-01-01,False
+SKL027,Kubernetes,Technical,Cloud Engineering,1-5,2022-06-01,False
+SKL028,Docker & Containerization,Technical,Cloud Engineering,1-5,2022-01-10,False
+SKL029,CI/CD Pipelines,Technical,Cloud Engineering,1-5,2022-03-01,False
+SKL030,Microservices Architecture,Technical,Software Engineering,1-5,2022-05-01,False
+SKL031,REST API Design,Technical,Software Engineering,1-5,2022-01-10,False
+SKL032,FastAPI Development,Technical,Software Engineering,1-5,2023-01-01,False
+SKL033,React Development,Technical,Software Engineering,1-5,2022-04-01,False
+SKL034,System Design,Technical,Software Engineering,1-5,2022-06-01,False
+SKL035,Data Governance,Functional,Data Engineering,1-5,2023-01-01,False
+SKL036,Business Analytics,Functional,Data Science,1-5,2022-02-01,False
+SKL037,Product Analytics,Functional,Product Management,1-5,2023-02-01,False
+SKL038,Client Relationship Management,Functional,Consulting,1-5,2022-01-10,False
+SKL039,Pre-Sales Solutioning,Functional,Consulting,1-5,2022-01-10,False
+SKL040,Agile & Scrum,Functional,Product Management,1-5,2022-01-10,False
+SKL041,Technical Writing,Functional,Learning and Development,1-5,2022-01-10,False
+SKL042,Instructional Design,Functional,Learning and Development,1-5,2022-01-10,False
+SKL043,Financial Modelling,Functional,Finance,1-5,2022-01-10,False
+SKL044,People Leadership,Leadership,Leadership,1-5,2022-01-10,False
+SKL045,Strategic Thinking,Leadership,Leadership,1-5,2022-01-10,False
+SKL046,Stakeholder Management,Leadership,Leadership,1-5,2022-01-10,False
+SKL047,Change Management,Leadership,Leadership,1-5,2023-01-01,False
+SKL048,Coaching & Mentoring,Leadership,Leadership,1-5,2022-01-10,False
+SKL049,Communication Skills,Behavioural,Behavioural,1-5,2022-01-10,False
+SKL050,Problem Solving,Behavioural,Behavioural,1-5,2022-01-10,False
+SKL051,Collaboration,Behavioural,Behavioural,1-5,2022-01-10,False
+SKL052,Adaptability,Behavioural,Behavioural,1-5,2022-01-10,False

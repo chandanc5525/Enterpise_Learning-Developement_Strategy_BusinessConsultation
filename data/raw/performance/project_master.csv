@@ -1,0 +1,107 @@
+project_id,project_name,department_id,project_type,start_date,end_date,status,project_manager_employee_id
+PRJ0001,Demand Forecasting Platform,DEP008,Client Delivery,2022-04-05,2022-12-31,Completed,EMP00042
+PRJ0002,Real-Time Recommendation Engine,DEP005,Product Development,2022-12-04,2023-12-04,Completed,EMP00023
+PRJ0003,Predictive Maintenance Dashboard,DEP014,Product Development,2022-02-20,2022-05-21,Completed,EMP00035
+PRJ0004,Marketing Mix Optimization Model,DEP008,Client Delivery,2022-11-28,2023-04-27,Completed,EMP00010
+PRJ0005,Cloud Migration Accelerator,DEP002,Client Delivery,2022-07-20,2022-12-17,Completed,EMP00034
+PRJ0006,Data Lakehouse Modernization,DEP014,Client Delivery,2022-01-16,2022-08-14,Completed,EMP00023
+PRJ0007,Inventory Replenishment Optimizer,DEP005,Internal R&D,2023-06-15,2024-06-14,Completed,EMP00023
+PRJ0008,Multi-Agent Research Assistant,DEP013,Internal R&D,2023-08-20,2024-01-17,Completed,EMP00069
+PRJ0009,Demand Forecasting Platform,DEP008,Client Delivery,2023-02-19,2023-11-16,Completed,EMP00089
+PRJ0010,Real-Time Recommendation Engine,DEP001,Client Delivery,2023-03-27,2024-03-26,Completed,EMP00035
+PRJ0011,HR Analytics Portal,DEP012,Consulting Engagement,2023-12-05,2024-03-04,Completed,EMP00014
+PRJ0012,HR Analytics Portal,DEP007,Client Delivery,2023-11-20,2024-04-18,Completed,EMP00072
+PRJ0013,Regulatory Compliance Monitoring System,DEP005,Client Delivery,2023-08-08,2023-11-06,Completed,EMP00023
+PRJ0014,Sentiment Analysis Dashboard,DEP004,Client Delivery,2023-11-03,2024-04-01,Completed,EMP00009
+PRJ0015,Intelligent Document Processing Suite,DEP005,Consulting Engagement,2023-02-04,2024-02-04,Completed,EMP00023
+PRJ0016,Predictive Maintenance Dashboard,DEP007,Client Delivery,2023-04-01,2024-03-31,Completed,EMP00084
+PRJ0017,Data Lakehouse Modernization,DEP013,Client Delivery,2023-12-06,2024-09-01,Completed,EMP00069
+PRJ0018,Data Lakehouse Modernization,DEP011,Client Delivery,2023-12-09,2024-03-08,Completed,EMP00064
+PRJ0019,Sentiment Analysis Dashboard,DEP014,Internal R&D,2024-02-21,2024-09-18,Completed,EMP00144
+PRJ0020,Real-Time Recommendation Engine,DEP008,Client Delivery,2024-02-22,2025-02-21,Completed,EMP00093
+PRJ0021,Customer Churn Prediction Engine,DEP008,Product Development,2024-11-02,2025-07-30,Completed,EMP00093
+PRJ0022,Automated QA Testing Framework,DEP008,Client Delivery,2024-07-08,2024-12-05,Completed,EMP00140
+PRJ0023,Agentic Workflow Automation Platform,DEP006,Internal R&D,2024-04-14,2024-11-10,Completed,EMP00028
+PRJ0024,Knowledge Base RAG Assistant,DEP003,Consulting Engagement,2024-05-26,2025-05-26,Completed,EMP00038
+PRJ0025,Multi-Agent Research Assistant,DEP009,Internal R&D,2024-11-13,2025-04-12,Completed,EMP00088
+PRJ0026,Data Lakehouse Modernization,DEP005,Consulting Engagement,2024-02-23,2024-05-23,Completed,EMP00023
+PRJ0027,Customer Churn Prediction Engine,DEP003,Consulting Engagement,2024-04-21,2025-04-21,Completed,EMP00038
+PRJ0028,Sentiment Analysis Dashboard,DEP008,Internal R&D,2024-07-19,2025-02-14,Completed,EMP00042
+PRJ0029,Knowledge Base RAG Assistant,DEP004,Client Delivery,2024-10-09,2025-03-08,Completed,EMP00146
+PRJ0030,Knowledge Base RAG Assistant,DEP009,Consulting Engagement,2024-08-01,2025-08-01,Completed,EMP00012
+PRJ0031,Predictive Maintenance Dashboard,DEP001,Client Delivery,2024-03-26,2025-03-26,Completed,EMP00022
+PRJ0032,Contract Intelligence Extractor,DEP004,Client Delivery,2024-04-03,2024-08-31,Completed,EMP00097
+PRJ0033,Automated QA Testing Framework,DEP013,Internal R&D,2024-01-02,2025-01-01,Completed,EMP00069
+PRJ0034,Cloud Migration Accelerator,DEP014,Product Development,2024-03-14,2024-06-12,Completed,EMP00046
+PRJ0035,Predictive Maintenance Dashboard,DEP008,Consulting Engagement,2024-01-06,2024-10-02,Completed,EMP00043
+PRJ0036,Cloud Migration Accelerator,DEP005,Internal R&D,2024-04-01,2024-06-30,Completed,EMP00160
+PRJ0037,Regulatory Compliance Monitoring System,DEP006,Product Development,2024-01-10,2024-06-08,Completed,EMP00025
+PRJ0038,Inventory Replenishment Optimizer,DEP004,Client Delivery,2024-08-12,2025-05-09,Completed,EMP00009
+PRJ0039,Marketing Mix Optimization Model,DEP009,Consulting Engagement,2025-01-24,2025-04-24,Completed,EMP00012
+PRJ0040,Real-Time Recommendation Engine,DEP002,Client Delivery,2025-01-13,2025-08-11,Completed,EMP00197
+PRJ0041,Contract Intelligence Extractor,DEP001,Client Delivery,2025-05-17,2026-02-11,Completed,EMP00350
+PRJ0042,Supply Chain Optimization Model,DEP003,Client Delivery,2025-07-11,2026-02-06,Completed,EMP00038
+PRJ0043,Inventory Replenishment Optimizer,DEP005,Client Delivery,2025-11-12,2026-04-11,Completed,EMP00352
+PRJ0044,Intelligent Document Processing Suite,DEP001,Consulting Engagement,2025-10-10,2026-01-08,Completed,EMP00121
+PRJ0045,Data Lakehouse Modernization,DEP005,Internal R&D,2025-11-02,2026-11-02,Completed,EMP00318
+PRJ0046,HR Analytics Portal,DEP010,Client Delivery,2025-01-05,2025-06-04,Completed,EMP00155
+PRJ0047,HR Analytics Portal,DEP008,Client Delivery,2025-06-16,2026-01-12,Completed,EMP00105
+PRJ0048,Regulatory Compliance Monitoring System,DEP004,Consulting Engagement,2025-09-12,2025-12-11,Completed,EMP00192
+PRJ0049,Automated QA Testing Framework,DEP014,Consulting Engagement,2025-01-16,2026-01-16,Completed,EMP00115
+PRJ0050,HR Analytics Portal,DEP002,Client Delivery,2025-09-26,2026-02-23,Completed,EMP00200
+PRJ0051,Intelligent Document Processing Suite,DEP001,Client Delivery,2025-10-07,2026-03-06,Completed,EMP00246
+PRJ0052,Regulatory Compliance Monitoring System,DEP010,Client Delivery,2025-11-24,2026-08-21,Completed,EMP00337
+PRJ0053,Automated QA Testing Framework,DEP010,Internal R&D,2025-09-17,2026-04-15,Completed,EMP00216
+PRJ0054,Demand Forecasting Platform,DEP014,Consulting Engagement,2025-02-06,2026-02-06,Completed,EMP00007
+PRJ0055,Fraud Detection Pipeline,DEP010,Client Delivery,2025-10-07,2026-05-05,Completed,EMP00337
+PRJ0056,Cloud Migration Accelerator,DEP014,Product Development,2025-08-06,2026-08-06,Completed,EMP00193
+PRJ0057,Agentic Workflow Automation Platform,DEP005,Product Development,2025-08-06,2026-05-03,Completed,EMP00272
+PRJ0058,Conversational Support Agent,DEP002,Client Delivery,2025-06-03,2026-06-03,Completed,EMP00207
+PRJ0059,Real-Time Recommendation Engine,DEP011,Consulting Engagement,2025-06-17,2025-11-14,Completed,EMP00297
+PRJ0060,Fraud Detection Pipeline,DEP014,Client Delivery,2025-12-21,2026-05-20,Completed,EMP00154
+PRJ0061,Cloud Migration Accelerator,DEP003,Consulting Engagement,2025-04-14,2025-09-11,Completed,EMP00038
+PRJ0062,Data Lakehouse Modernization,DEP004,Consulting Engagement,2025-01-05,2025-06-04,Completed,EMP00215
+PRJ0063,Multi-Agent Research Assistant,DEP004,Client Delivery,2025-12-02,2026-06-30,Completed,EMP00339
+PRJ0064,Intelligent Document Processing Suite,DEP003,Client Delivery,2025-05-27,2025-12-23,Completed,EMP00038
+PRJ0065,Data Lakehouse Modernization,DEP001,Internal R&D,2025-04-13,2025-11-09,Completed,EMP00121
+PRJ0066,Marketing Mix Optimization Model,DEP003,Client Delivery,2025-06-13,2025-11-10,Completed,EMP00038
+PRJ0067,Demand Forecasting Platform,DEP006,Product Development,2025-10-04,2026-05-02,Completed,EMP00025
+PRJ0068,Customer Churn Prediction Engine,DEP008,Client Delivery,2025-09-26,2026-04-24,Completed,EMP00335
+PRJ0069,Sentiment Analysis Dashboard,DEP002,Client Delivery,2026-05-25,2026-08-23,Completed,EMP00207
+PRJ0070,Multi-Agent Research Assistant,DEP004,Internal R&D,2026-02-22,2026-11-19,Completed,EMP00570
+PRJ0071,Conversational Support Agent,DEP007,Client Delivery,2026-06-15,,Active,EMP00084
+PRJ0072,Real-Time Recommendation Engine,DEP003,Consulting Engagement,2026-12-26,,Active,EMP00472
+PRJ0073,Automated QA Testing Framework,DEP009,Consulting Engagement,2026-07-16,,Active,EMP00572
+PRJ0074,Agentic Workflow Automation Platform,DEP002,Consulting Engagement,2026-08-04,,Active,EMP00200
+PRJ0075,Inventory Replenishment Optimizer,DEP013,Consulting Engagement,2026-02-28,2026-07-28,Completed,EMP00069
+PRJ0076,Conversational Support Agent,DEP002,Internal R&D,2026-10-15,,Active,EMP00207
+PRJ0077,Regulatory Compliance Monitoring System,DEP006,Internal R&D,2026-09-17,,Active,EMP00559
+PRJ0078,Supply Chain Optimization Model,DEP004,Consulting Engagement,2026-04-21,2026-11-17,Completed,EMP00506
+PRJ0079,Marketing Mix Optimization Model,DEP002,Client Delivery,2026-09-09,,Active,EMP00197
+PRJ0080,Agentic Workflow Automation Platform,DEP014,Client Delivery,2026-02-04,,Active,EMP00411
+PRJ0081,Conversational Support Agent,DEP005,Consulting Engagement,2026-04-03,,Active,EMP00226
+PRJ0082,Cloud Migration Accelerator,DEP011,Client Delivery,2026-01-05,,Active,EMP00282
+PRJ0083,Real-Time Recommendation Engine,DEP003,Client Delivery,2026-09-14,,Active,EMP00514
+PRJ0084,Agentic Workflow Automation Platform,DEP014,Client Delivery,2026-11-20,,Active,EMP00457
+PRJ0085,Supply Chain Optimization Model,DEP008,Client Delivery,2026-03-09,2026-10-05,Completed,EMP00340
+PRJ0086,Cloud Migration Accelerator,DEP010,Consulting Engagement,2026-11-05,,Active,EMP00337
+PRJ0087,Marketing Mix Optimization Model,DEP011,Client Delivery,2026-11-17,,Active,EMP00282
+PRJ0088,HR Analytics Portal,DEP006,Consulting Engagement,2026-08-10,,Active,EMP00269
+PRJ0089,Demand Forecasting Platform,DEP001,Internal R&D,2026-04-18,2026-07-17,Completed,EMP00035
+PRJ0090,Supply Chain Optimization Model,DEP005,Consulting Engagement,2026-09-01,,Active,EMP00226
+PRJ0091,Marketing Mix Optimization Model,DEP011,Internal R&D,2026-02-08,2026-09-06,Completed,EMP00297
+PRJ0092,Conversational Support Agent,DEP004,Internal R&D,2026-06-19,,Active,EMP00013
+PRJ0093,Knowledge Base RAG Assistant,DEP008,Client Delivery,2026-02-05,,Active,EMP00089
+PRJ0094,Supply Chain Optimization Model,DEP008,Client Delivery,2026-06-18,,Active,EMP00510
+PRJ0095,Automated QA Testing Framework,DEP004,Client Delivery,2026-05-16,,Active,EMP00013
+PRJ0096,Data Lakehouse Modernization,DEP004,Consulting Engagement,2026-10-16,,Active,EMP00060
+PRJ0097,Data Lakehouse Modernization,DEP008,Product Development,2026-05-13,,Active,EMP00549
+PRJ0098,Regulatory Compliance Monitoring System,DEP007,Consulting Engagement,2026-01-16,,Active,EMP00084
+PRJ0099,Marketing Mix Optimization Model,DEP006,Client Delivery,2026-06-27,2026-11-24,Completed,EMP00028
+PRJ0100,Knowledge Base RAG Assistant,DEP001,Product Development,2026-04-04,2026-07-03,Completed,EMP00386
+PRJ0101,Demand Forecasting Platform,DEP008,Consulting Engagement,2026-12-27,,Active,EMP00042
+PRJ0102,Marketing Mix Optimization Model,DEP010,Internal R&D,2026-02-18,2026-05-19,Completed,EMP00374
+PRJ0103,HR Analytics Portal,DEP002,Consulting Engagement,2026-09-08,,On Hold,EMP00151
+PRJ0104,Sentiment Analysis Dashboard,DEP002,Internal R&D,2026-11-23,,Active,EMP00197
+PRJ0105,Intelligent Document Processing Suite,DEP005,Consulting Engagement,2026-12-01,,Active,EMP00323
+PRJ0106,Regulatory Compliance Monitoring System,DEP008,Consulting Engagement,2026-09-10,,Active,EMP00042

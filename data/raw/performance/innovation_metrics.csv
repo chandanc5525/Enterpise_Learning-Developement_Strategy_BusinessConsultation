@@ -1,0 +1,41 @@
+innovation_id,employee_id,contribution_type,contribution_date,title,impact_level
+INM00001,EMP00314,Internal Tool,2026-04-07,Automated Prompt-Eval Harness,External
+INM00002,EMP00249,Process Improvement,2026-12-22,Cost-Optimization Dashboard,Company-wide
+INM00003,EMP00556,Internal Tool,2026-07-22,Internal RAG Accelerator Toolkit,Team
+INM00004,EMP00222,Process Improvement,2026-07-08,Automated Prompt-Eval Harness,Team
+INM00005,EMP00165,Internal Tool,2026-07-19,Synthetic Data Generation Utility,Company-wide
+INM00006,EMP00221,Internal Tool,2026-12-02,Client Onboarding Automation,Team
+INM00007,EMP00433,Publication,2026-11-09,Internal RAG Accelerator Toolkit,Department
+INM00008,EMP00013,Publication,2025-01-11,Internal RAG Accelerator Toolkit,Team
+INM00009,EMP00032,Internal Tool,2022-11-02,Cost-Optimization Dashboard,Department
+INM00010,EMP00363,Process Improvement,2026-12-08,Reusable Agent Tooling Library,Department
+INM00011,EMP00175,Open Source,2026-12-03,Automated Prompt-Eval Harness,Department
+INM00012,EMP00342,Process Improvement,2026-07-27,Model-Drift Monitoring Service,Company-wide
+INM00013,EMP00384,Internal Tool,2026-10-10,Model-Drift Monitoring Service,Department
+INM00014,EMP00226,Open Source,2026-03-28,Internal RAG Accelerator Toolkit,Department
+INM00015,EMP00128,Internal Tool,2026-02-09,Reusable Agent Tooling Library,Company-wide
+INM00016,EMP00343,Internal Tool,2025-12-27,Automated Prompt-Eval Harness,Company-wide
+INM00017,EMP00041,Process Improvement,2025-01-21,Internal RAG Accelerator Toolkit,Company-wide
+INM00018,EMP00477,Publication,2026-07-09,Cost-Optimization Dashboard,External
+INM00019,EMP00078,Publication,2025-09-22,Internal Hackathon Winning Prototype,Company-wide
+INM00020,EMP00544,Process Improvement,2026-11-10,Model-Drift Monitoring Service,External
+INM00021,EMP00187,Open Source,2025-03-18,Automated Prompt-Eval Harness,Team
+INM00022,EMP00137,Process Improvement,2026-05-29,Cost-Optimization Dashboard,Team
+INM00023,EMP00452,Open Source,2026-11-17,Synthetic Data Generation Utility,Team
+INM00024,EMP00052,Process Improvement,2024-12-01,Automated Prompt-Eval Harness,External
+INM00025,EMP00076,Process Improvement,2026-07-07,Internal RAG Accelerator Toolkit,Company-wide
+INM00026,EMP00005,Patent Filing,2023-09-14,Automated Prompt-Eval Harness,Team
+INM00027,EMP00121,Open Source,2026-07-08,Internal Hackathon Winning Prototype,Team
+INM00028,EMP00119,Internal Tool,2026-12-19,Cost-Optimization Dashboard,Team
+INM00029,EMP00039,Internal Tool,2026-01-09,Reusable Agent Tooling Library,Department
+INM00030,EMP00465,Process Improvement,2026-10-16,Reusable Agent Tooling Library,Department
+INM00031,EMP00092,Publication,2025-10-12,Internal Hackathon Winning Prototype,Team
+INM00032,EMP00504,Patent Filing,2026-09-25,Internal Hackathon Winning Prototype,Team
+INM00033,EMP00190,Publication,2025-09-05,Model-Drift Monitoring Service,Company-wide
+INM00034,EMP00268,Patent Filing,2026-09-11,Internal RAG Accelerator Toolkit,Team
+INM00035,EMP00357,Internal Tool,2026-12-11,Reusable Agent Tooling Library,Team
+INM00036,EMP00319,Internal Tool,2026-02-07,Automated Prompt-Eval Harness,Department
+INM00037,EMP00360,Process Improvement,2026-12-26,Internal Hackathon Winning Prototype,Team
+INM00038,EMP00282,Internal Tool,2026-12-02,Model-Drift Monitoring Service,Department
+INM00039,EMP00099,Internal Tool,2025-11-05,Automated Prompt-Eval Harness,External
+INM00040,EMP00276,Internal Tool,2026-05-10,Client Onboarding Automation,Company-wide

@@ -1,0 +1,57 @@
+<svg viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg" font-family="'Open Sans','Segoe UI',Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1221"/>
+      <stop offset="55%" stop-color="#101b36"/>
+      <stop offset="100%" stop-color="#15295c"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+
+  <!-- abstract ascending bar-chart motif, right side (growth 45 -> 500 employees) -->
+  <g opacity="0.95">
+    <rect x="860" y="230" width="34" height="60" rx="4" fill="url(#bars)"/>
+    <rect x="906" y="200" width="34" height="90" rx="4" fill="url(#bars)"/>
+    <rect x="952" y="165" width="34" height="125" rx="4" fill="url(#bars)"/>
+    <rect x="998" y="125" width="34" height="165" rx="4" fill="url(#bars)"/>
+    <rect x="1044" y="95" width="34" height="195" rx="4" fill="url(#bars)"/>
+    <rect x="1090" y="60" width="34" height="230" rx="4" fill="url(#bars)"/>
+    <rect x="1136" y="30" width="34" height="260" rx="4" fill="url(#bars)"/>
+  </g>
+  <!-- thin baseline under the bars -->
+  <line x1="850" y1="290" x2="1190" y2="290" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- connecting node/graph motif, left margin accent -->
+  <g stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <circle cx="56" cy="64" r="4" fill="#38bdf8" fill-opacity="0.8" stroke="none"/>
+    <circle cx="96" cy="100" r="3" fill="#38bdf8" fill-opacity="0.6" stroke="none"/>
+    <circle cx="44" cy="120" r="3" fill="#38bdf8" fill-opacity="0.6" stroke="none"/>
+    <path d="M56 64 L96 100 M56 64 L44 120 M96 100 L44 120"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="64" y="118" fill="#5eead4" font-size="18" font-weight="700" letter-spacing="3">CONFIDENTIAL CLIENT ENGAGEMENT</text>
+
+  <!-- main title -->
+  <text x="62" y="176" fill="#ffffff" font-size="46" font-weight="800" letter-spacing="0.5">L&amp;D INTELLIGENCE PLATFORM</text>
+
+  <!-- subtitle -->
+  <text x="64" y="214" fill="#c7d2e8" font-size="21" font-weight="400">57 Tables &#183; 9 Business Domains &#183; 115,815 Rows &#183; 2022&#8211;2026</text>
+
+  <!-- status badge -->
+  <g transform="translate(64,244)">
+    <rect x="0" y="0" width="196" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-opacity="0.65" stroke-width="1.25"/>
+    <circle cx="20" cy="17" r="5" fill="#5eead4"/>
+    <text x="36" y="23" fill="#eafff8" font-size="15" font-weight="700" letter-spacing="1.5">BENGALURU &#183; EST. 2022</text>
+  </g>
+</svg>

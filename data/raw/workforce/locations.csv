@@ -1,0 +1,6 @@
+location_id,city,state,country,office_type,date_opened,seating_capacity
+LOC001,Bengaluru,Karnataka,India,Headquarters,2022-01-01,600.0
+LOC002,Pune,Maharashtra,India,Delivery Center,2023-03-01,350.0
+LOC003,Hyderabad,Telangana,India,Delivery Center,2024-01-15,350.0
+LOC004,Mumbai,Maharashtra,India,Regional Office,2024-07-01,120.0
+LOC005,Remote,Pan-India,India,Remote Hub,2022-06-01,

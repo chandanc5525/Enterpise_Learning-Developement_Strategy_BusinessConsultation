@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# All data files are tracked intentionally for this project
+# (data/database/*.db, data/excel/*.xlsx, data/raw/**/*.csv) -- do not ignore.
